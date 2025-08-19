@@ -1,0 +1,13 @@
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\AutenticacaoApplication.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\config\SecurityConfig.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\controller\AnaliseController.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\controller\InfoJsoupController.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\model\Analise.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\model\InfoWhois.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\model\Usuario.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\model\VerificacaoURL.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\repository\UsuarioRepository.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\service\AnaliseService.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\service\InfoJsoupService.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\service\InfoWhoisService.java
+C:\Users\PICHAU\Desktop\Themyra-0\src\main\java\com\example\autenticacao\service\UsuarioDetailsService.java

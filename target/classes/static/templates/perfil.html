@@ -1,0 +1,217 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../css/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/perfil.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Ícones do Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body class="m-0 p-0 box-border">
+    <section class="flex max-w-full h-screen flex bg-[radial-gradient(circle,_#2d2d2d,_#000000)]">
+        <aside id="sidebar"
+            class="flex flex-col w-[12%] hidden sm:flex sm:w-[4%] sidebar justify-center items-center p-4 border-2 rounded-2xl  border-none shadow-lg m-1">
+            <ul class="menu rounded-box">
+                <li>
+                    <a>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <main id="header e content" class="content grow flex flex-col justify-between border-none">
+            <div class="navbar shadow-sm h-[8%] sm:h-[3%]">
+                <div class="flex-1">
+                    <a class="btn btn-ghost text-xl">Themyra</a>
+                </div>
+                <div class="flex gap-2">
+
+                    <div class="dropdown dropdown-end">
+                        <div tabindex="0" role="button" class="btn btn-ghost btn-circle avatar">
+                            <div class="w-10 rounded-full">
+                                <img alt="Tailwind CSS Navbar component" src="../css/img/perfilPng.png" />
+                            </div>
+                        </div>
+                        <ul tabindex="0" class="menu menu-xs dropdown-content rounded-box z-1 mt-3 w-40 sm:w-52 p-2 shadow-sm">
+                            <li>
+                                <a class="justify-between">
+                                    Perfil
+                                </a>
+                            </li>
+                            <li><a>Configurações</a></li>
+                            <li><a>Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        <section class="flex-1 overflow-y-auto p-4">   
+            <div class="container mt-4">
+ <div class="container mt-4">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <!-- Cabeçalho -->
+                <div class="mb-4">
+                    <h1 class="h2 fw-bold">
+                        <i class="bi bi-person text-primary me-2"></i><span class="span-meu_perfil">Meu Perfil</span>
+                    </h1>
+                    <p class="text-muted_meuperfil">Gerencie suas informações pessoais</p>
+                </div>
+
+                <!-- Card do Perfil -->
+                <div class="card mb-4">
+                    <div class="card-body">
+                        <div class="row">
+                            <div class="col-md-4 text-center mb-4">
+                                <img src="https://via.placeholder.com/150x150/6c757d/ffffff?text=Foto" 
+                                     alt="Foto do Perfil" 
+                                     class="rounded-circle profile-img mb-3" 
+                                     id="profileImage">
+                                <div>
+                                    <label for="imageUpload" class="btn btn-outline-primary btn-sm">
+                                        <i class="bi bi-camera me-1"></i>Alterar Foto
+                                    </label>
+                                    <input type="file" id="imageUpload" class="d-none" accept="image/*">
+                                </div>
+                            </div>
+                            <div class="col-md-8">
+                                <form id="profileForm">
+                                    <div class="mb-3">
+                                        <label for="fullName" class="form-label">Nome Completo</label>
+                                        <input type="text" class="form-control" id="fullName" value="João Silva">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="email" class="form-label">E-mail</label>
+                                        <input type="email" class="form-control" id="email" value="joao@exemplo.com" readonly>
+                                        <div class="form-text">O e-mail não pode ser alterado</div>
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="phone" class="form-label">Telefone</label>
+                                        <input type="tel" class="form-control" id="phone" value="+55 (11) 99999-9999">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="company" class="form-label">Empresa</label>
+                                        <input type="text" class="form-control" id="company" value="Empresa ABC">
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="bio" class="form-label">Biografia</label>
+                                        <textarea class="form-control" id="bio" rows="3" placeholder="Conte um pouco sobre você..."></textarea>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-footer bg-transparent">
+                        <div class="d-flex justify-content-end gap-2">
+                            <button type="button" class="btn btn-outline-secondary" id="cancelBtn">
+                                <i class="bi bi-x-circle me-1"></i>Cancelar
+                            </button>
+                            <button type="button" class="btn btn-primary" id="saveBtn">
+                                <i class="bi bi-check-circle me-1"></i>Salvar Alterações
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card de Configurações -->
+                <div class="card mb-4">
+                    <div class="card-header">
+                        <h5 class="card-title mb-0">
+                            <i class="bi bi-gear me-2"></i>Configurações
+                        </h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-check form-switch">
+                                    <input class="form-check-input" type="checkbox" id="emailNotifications" checked>
+                                    <label class="form-check-label" for="emailNotifications">
+                                        Notificações por E-mail
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-check form-switch">
+                                    <input class="form-check-input" type="checkbox" id="autoScan">
+                                    <label class="form-check-label" for="autoScan">
+                                        Verificação Automática
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-check form-switch">
+                                    <input class="form-check-input" type="checkbox" id="darkMode">
+                                    <label class="form-check-label" for="darkMode">
+                                        Modo Escuro
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-check form-switch">
+                                    <input class="form-check-input" type="checkbox" id="saveHistory" checked>
+                                    <label class="form-check-label" for="saveHistory">
+                                        Salvar Histórico
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>           
+
+    <!-- Toast para notificações -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+        <div id="successToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header">
+                <i class="bi bi-check-circle-fill text-success me-2"></i>
+                <strong class="me-auto">Sucesso</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+            </div>
+            <div class="toast-body">
+                Perfil atualizado com sucesso!
+            </div>
+        </div>
+    </div>
+            </div>
+        </section>
+        </main>
+    </section>
+
+<!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../javascript/perfil.js"></script>
+</body>
+
+</html>

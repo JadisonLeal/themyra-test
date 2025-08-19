@@ -1,0 +1,186 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="../css/output.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/dashboard.css">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Ícones do Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+
+<body class="m-0 p-0 box-border">
+    <section class="flex max-w-full h-screen flex bg-[radial-gradient(circle,_#2d2d2d,_#000000)]">
+        <aside id="sidebar"
+            class="flex flex-col w-[12%] hidden sm:flex sm:w-[4%] sidebar justify-center items-center p-4 border-2 rounded-2xl  border-none shadow-lg m-1">
+            <ul class="menu rounded-box">
+                <li>
+                    <a>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </a>
+                </li>
+                <li>
+                    <a>
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                        </svg>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+        <main id="header e content" class="content grow flex flex-col justify-between border-none">
+            <div class="navbar shadow-sm h-[8%] sm:h-[3%]">
+                <div class="flex-1">
+                    <a class="btn btn-ghost text-xl">Themyra</a>
+                </div>
+                <div class="flex gap-2">
+
+                    <div class="dropdown dropdown-end">
+                        <div tabindex="0" role="button" class="btn btn-ghost btn-circle avatar">
+                            <div class="w-10 rounded-full">
+                                <img alt="Tailwind CSS Navbar component" src="../css/img/perfilPng.png" />
+                            </div>
+                        </div>
+                        <ul tabindex="0" class="menu menu-xs dropdown-content rounded-box z-1 mt-3 w-40 sm:w-52 p-2 shadow-sm">
+                            <li>
+                                <a class="justify-between">
+                                    Perfil
+                                </a>
+                            </li>
+                            <li><a>Configurações</a></li>
+                            <li><a>Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        <section class="flex-1 overflow-y-auto p-4">   
+            <div class="container mt-4">
+        <!-- Cabeçalho -->
+        <div class="row mb-4">
+            <div class="col">
+                <h1 class="h2 fw-bold">
+                    <i class="bi bi-bar-chart text-primary me-2"></i><span class="span-dashboard">Dashboard</span>
+                </h1>
+                <p class="text-muted_dashboard">Visão geral das suas verificações de segurança</p>
+            </div>
+        </div>
+
+        <!-- Cards de Estatísticas -->
+        <div class="row g-4 mb-5">
+            <div class="col-md-6 col-lg-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <i class="bi bi-globe stat-icon text-primary mb-3"></i>
+                        <h3 class="card-title" id="total-scans">0</h3>
+                        <p class="card-text_descricao">Total de Verificações</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <i class="bi bi-shield-check stat-icon text-success mb-3"></i>
+                        <h3 class="card-title text-success" id="safe-scans">0</h3>
+                        <p class="card-text_descricao ">Links Seguros</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <i class="bi bi-exclamation-triangle stat-icon text-warning mb-3"></i>
+                        <h3 class="card-title text-warning" id="suspicious-scans">0</h3>
+                        <p class="card-text_descricao ">Links Suspeitos</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6 col-lg-3">
+                <div class="card text-center">
+                    <div class="card-body">
+                        <i class="bi bi-x-octagon stat-icon text-danger mb-3"></i>
+                        <h3 class="card-title text-danger" id="dangerous-scans">0</h3>
+                        <p class="card-text_descricao">Links Perigosos</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Gráficos -->
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title mb-0">Distribuição de Resultados</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="chart-container">
+                            <canvas id="pieChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="card">
+                    <div class="card-header">
+                        <h5 class="card-title mb-0">Verificações por Dia</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="chart-container">
+                            <canvas id="lineChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mensagem para quando não há dados -->
+        <div id="no-data-message" class="row mt-5 d-none">
+            <div class="col">
+                <div class="card text-center">
+                    <div class="card-body py-5">
+                        <i class="bi bi-bar-chart text-muted" style="font-size: 4rem;"></i>
+                        <h3 class="card-title mt-3">Nenhuma verificação ainda</h3>
+                        <p class="card-text text-muted">Faça sua primeira verificação para ver os dados no dashboard</p>
+                        <a href__="index.html" class="btn btn-primary">
+                            <i class="bi bi-search me-2"></i>Fazer Verificação
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+         </div>
+        </section>
+         </main>
+    </section>       
+<!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../javascript/dashboard.js"></script>
+</body>
+
+</html>

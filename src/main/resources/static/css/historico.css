@@ -1,0 +1,64 @@
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+.span-historico {
+    font-weight: 600;
+    color: #616466;
+}
+
+.text-muted_historico {
+    font-weight: 600;
+    font-size: 1.2rem;
+    color: #616466;
+}
+
+.navbar-brand {
+    font-weight: 700;
+}
+
+.card{
+    background-color: #616466 !important;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+input#searchInput {
+    background-color: #616466 !important; 
+    color: #f8f9fa !important;        
+    border: solid 1px #f8f9fa !important; 
+}
+
+input#searchInput::placeholder {  
+    color: #d4d6d8 !important;       
+}
+
+.status {
+    background-color: #616466 !important;
+    color: #f8f9fa !important;
+}
+
+.history-item {
+    transition: all 0.3s ease;
+}
+.history-item:hover {
+    background-color: #f8f9fa;
+    transform: translateX(5px);
+}
+.url-text {
+    font-family: 'Courier New', monospace;
+    word-break: break-all;
+    text-decoration: underline;
+}
+
+.bi-x-circle {
+    color: red;
+}
+
+.bi-x-circle_text {
+    color: red;
+    font-weight: 600;
+}
